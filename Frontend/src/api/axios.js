@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: 'http://localhost:5000/api', // For local development
+  baseURL: 'https://ticket-booking-system-2-3em6.onrender.com/api', // For local development
   headers: {
     'Content-Type': 'application/json',
   },
